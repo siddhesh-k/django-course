@@ -1,0 +1,21 @@
+
+<html >
+<head>
+    <title>SignIn</title>
+</head>
+<body>
+    <div>
+        Signin
+    </div>
+    <form method="post">
+        {% csrf_token %}
+    <div>
+        Name:<input type="text" name="name" value="{{name}}"><br>
+        Password: <input type="password" name="password" value="{{password}}"><br>
+        <input type="submit" value="Submit">
+        <br>
+        Hello {{name}} your password is {{ password}}
+    </div>
+        </form>
+</body>
+</html>

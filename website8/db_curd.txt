@@ -1,0 +1,9 @@
+create a new urls.py in curd_test folder
+and forms.py, views.py
+
+create models
+create superuser
+make migration
+migrate
+
+add the details model to admin

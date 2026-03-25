@@ -1,0 +1,111 @@
+------------------------------------------------------------------
+first add the project name in setting.py in Installed_App=[]
+
+==add templets={
+'DIRS': [
+            BASE_DIR,'templets'
+        ],
+}
+==add static folder
+STATICFILES_DIRS=[
+    BASE_DIR,"static"
+]
+--------------------------------------------------------------
+#load
+in .html file add following to get the static files
+{% load static %}
+
+call it using {% static 'file_path' %}
+eg
+ <img src="{% static 'img/pudding.jpg' %}" alt="img">
+--------------------------------------------------------
+#include
+in .html file add following to get a static for header and footer
+to use it multiple time and initializing for only once
+and export in other files
+---------------------------------------------------------------------------
+
+----------------------------------------------------------------------------
+#extends
+in a master.html file add following to get a static file and use if for all the files
+
+--master.html
+
+<html>
+all the code which will be static...
+
+{% block content_name %}
+
+{% endblock %}
+
+...will be static
+</html>
+
+
+--otherpages.html
+
+{% extends "master.html" %}
+{% block content_name %}
+    ...content of this specific page
+{% endblock %}
+
+------------------------------------------------------------
+
+
+we need to give csrf toke for post methods inside the form
+{% csrf_token %}
+
+------------------------------------------------------------------
+
+for using django forms create a forms.py file
+
+
+------------------------------------------------------------------------------
+for loops sets, available with the loop function of django
+
+variables
+
+forloop.counter
+forloop.counter0
+forloop.revcounter
+
+forloop.revcounter
+forloop.first
+forloop.last
+forloop.parentloop
+---------------------------------------------------------------------
+
+
+
+-------------------------------------------------------------
+for reversing the values in a list
+syntax:
+{%for i in list reverse %}
+{%endfor%}
+-----------------------------------------------
+
+
+--------------------------------------------------
+include for models
+startapp name in setting.py, this case 'test1'
+
+INSTALLED_APPS =[
+    'TEST1'
+]
+--------------------------------------------------------------
+
+to show the data of your tables in /admin
+add registration in the  ADMIN.PY file of the tables you want to display
+
+
+
+---------------------------------------------------------------
+
+one to one syntax
+
+onrToToneField(to,on_delete, parent_link, **options)
+
+
+superuser in heroku pass
+siddhkhadapkar22@gmail.com
+siddhesh1234K

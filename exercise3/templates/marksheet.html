@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">Send</button>
+        <br>
+        {% if result %}
+        <h1>{{fname}} {{lname}}'s Result</h1>
+        <h3>
+            Total Marks Obtained: {{final_marks}}/{{total_marks}}
+        </h3>
+        <h3>
+        Status: {{result}}
+        </h3>
+        {% endif %}
+    </form>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<html>
+
+<head>
+    <title>Example</title>
+</head>
+
+<body>
+    <h1>Books</h1>
+    Title: {{title}}<br>
+    Part: {{part}}<br>
+    No. pages: {{pages}}<br>
+    Genres:
+    {% for genre in genres %}
+    {{forloop.counter}} {{genre}}<br>
+    {% endfor %}
+    Author:
+    <table border="1" >
+        <tr>
+            <th> name</th>
+            <th>age</th>
+        </tr>
+        {% for details in author %}
+        <tr>
+            <th>{{details.name}}</th>
+            <th>{{details.age}}</th>
+        </tr>
+        {% endfor %}
+    </table>
+
+    {% for age in ages %}
+        {% if age > 20 %}
+    <div>{{age}}</div>
+        {% endif %}
+    {% endfor %}
+
+    <h2>Last author</h2>
+    {% for name in author %}
+        {% if forloop.last %}
+            <div>{{name.name}}</div>
+        {% endif %}
+    {% endfor %}
+
+</body>
+</html>

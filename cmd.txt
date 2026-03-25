@@ -1,0 +1,28 @@
+python shell
+>py manage.py shell
+
+
+creating a project
+>django-admin startproject project_name
+
+run project
+>python manage.py runserver
+
+create a startapp
+>py manage.py startapp my_app
+
+create the migration (creates sql query and in migrations file )
+>py manage.py makemigrations my_app
+
+migrate the migrations (create the table)
+>py manage.py migrate
+
+
+
+create admin/superuser
+>py manage.py createsuperuser
+
+create a user in cmd
+>>>from test1.models import Employee
+>>> emp = Employee(empId='1', empName="abc")
+>>> emp.save()

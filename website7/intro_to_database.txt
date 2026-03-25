@@ -1,0 +1,18 @@
+include
+startapp name in setting.py, this case 'test1'
+
+INSTALLED_APPS =[
+    'TEST1'
+]
+
+sum a column values
+avg
+count
+min
+max
+mysql>select sum(column_name) from table_name;
+
+order by
+mysql> select * from table_name order by column_name;
+
+mysql> select * from table_name order by column_name desc;

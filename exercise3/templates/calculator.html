@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+</head>
+<body>
+    <form >
+        <div style="text-align:center; margin-top:5em" >
+            First Number:<input type="number" name="firstno" required>
+            <br>
+            <br>
+            <select name="operation">
+            <option selected>Addition</option>
+            <option>Subtract</option>
+            <option>Multiply</option>
+            <option>Divide</option>
+            </select>
+            <br>
+            <br>
+            Second Number:<input type="number" name="secondno" required>
+            <br>
+            <br>
+            <button type="submit">Enter</button>
+            <br>
+            <br>
+            Result:
+            <input type="text" value={{result}} disabled>
+       </div>
+
+    </form>
+</body>
+</html>
